@@ -1,5 +1,8 @@
 # buildstream-sdk
 
+> [!NOTE]
+> Ongoing development lives under [`amphora-build`](https://github.com/amphora-build). The [`amphora-dev`](https://github.com/amphora-dev) organization is a frozen submission snapshot reserved for the **Kiroween 2026** hackathon.
+
 Shared, immutable BuildStream foundations for Amphora repositories.
 
 ## Published elements

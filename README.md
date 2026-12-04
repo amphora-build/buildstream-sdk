@@ -35,7 +35,7 @@ kind: junction
 
 sources:
 - kind: git
-  url: https://github.com/amphora-dev/buildstream-sdk.git
+  url: https://github.com/amphora-build/buildstream-sdk.git
   ref: <exact-sdk-repository-commit>
 ```
 
